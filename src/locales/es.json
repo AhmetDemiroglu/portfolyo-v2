@@ -316,7 +316,7 @@
             },
             "purescan": {
                 "title": "PureScan - Análisis de Ingredientes Cosméticos",
-                "description": "Lee los ingredientes de un producto cosmético con la cámara o el código de barras y los puntúa según el tipo de piel. La función Gabinete comprueba la compatibilidad entre los productos que ya tienes. Incluye un resumen hablado y un asistente de chat. Disponible en Google Play.",
+                "description": "Lee los ingredientes de un producto cosmético con la cámara o el código de barras y los puntúa según el tipo de piel. La función Gabinete comprueba la compatibilidad entre los productos que ya tienes. Incluye un resumen hablado y un asistente de chat. Disponible en Google Play y App Store.",
                 "tags": [
                     "React",
                     "Capacitor",

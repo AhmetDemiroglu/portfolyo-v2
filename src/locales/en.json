@@ -316,7 +316,7 @@
             },
             "purescan": {
                 "title": "PureScan - Cosmetic Ingredient Analyzer",
-                "description": "Reads a cosmetic product's ingredients from the camera or a barcode and scores them for a given skin type. The Cabinet feature checks the products you own against each other. Includes a spoken summary and a chat assistant. Live on Google Play.",
+                "description": "Reads a cosmetic product's ingredients from the camera or a barcode and scores them for a given skin type. The Cabinet feature checks the products you own against each other. Includes a spoken summary and a chat assistant. Live on Google Play and the App Store.",
                 "tags": [
                     "React",
                     "Capacitor",

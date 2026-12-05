@@ -316,7 +316,7 @@
             },
             "purescan": {
                 "title": "PureScan - Kozmetik İçerik Analizi",
-                "description": "Kozmetik ürünün içeriğini kameradan ya da barkoddan okur, cilt tipine göre uyumluluk skoru verir. Kabin özelliği eldeki ürünlerin birbiriyle uyumunu denetler. Sesli özet ve sohbet asistanı içerir. Google Play'de yayında.",
+                "description": "Kozmetik ürünün içeriğini kameradan ya da barkoddan okur, cilt tipine göre uyumluluk skoru verir. Kabin özelliği eldeki ürünlerin birbiriyle uyumunu denetler. Sesli özet ve sohbet asistanı içerir. Google Play ve App Store'da yayında.",
                 "tags": [
                     "React",
                     "Capacitor",

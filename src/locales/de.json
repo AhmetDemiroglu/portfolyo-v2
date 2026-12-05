@@ -316,7 +316,7 @@
             },
             "purescan": {
                 "title": "PureScan - Kosmetik-Inhaltsstoff-Analyse",
-                "description": "Liest die Inhaltsstoffe eines Kosmetikprodukts per Kamera oder Barcode und bewertet sie nach Hauttyp. Die Kabinett-Funktion prüft die vorhandenen Produkte gegeneinander. Mit gesprochener Zusammenfassung und Chat-Assistent. Bei Google Play verfügbar.",
+                "description": "Liest die Inhaltsstoffe eines Kosmetikprodukts per Kamera oder Barcode und bewertet sie nach Hauttyp. Die Kabinett-Funktion prüft die vorhandenen Produkte gegeneinander. Mit gesprochener Zusammenfassung und Chat-Assistent. Bei Google Play und im App Store verfügbar.",
                 "tags": [
                     "React",
                     "Capacitor",
